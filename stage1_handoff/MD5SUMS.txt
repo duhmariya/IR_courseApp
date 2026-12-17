@@ -1,0 +1,8 @@
+483381186d511cc2beed164bb6094c6d  course_offerings.parquet
+a1406d96372e352bb3c86853aa8ab622  courses.parquet
+e335c86c47d442f589280dde1a69ef57  enroll.parquet
+b61d95442e9cb51801b429f4f3acc96d  k4_concepts.parquet
+f48e9543b14c6b980d01a5c288b64ac4  k5_course_concept.parquet
+0734b5727882a9883717e52f9c7eaa90  k5_courses.parquet
+9b5902120aeb505c1831bc6cb42ff029  course_vectors.npy
+7bea708f72f42a22785dd887ee3bf9c3  course_vectors_index.csv
