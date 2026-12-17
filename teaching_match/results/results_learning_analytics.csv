@@ -1,0 +1,21 @@
+query,rank,課程鍵,similarity,開課系所代碼,offered_ay113,enrolled,rejected,rejection_rate,other_dept_share,thin_syllabus,課程名稱,開課系所,學制,授課語言
+learning analytics,1,FM6111｜人工智慧/機器學習的財務應用,0.5756,4008,False,,,,,False,人工智慧/機器學習的財務應用,財務金融學系,碩士班,英語
+learning analytics,2,MB5044｜人工智慧/機器學習的財務應用,0.5756,4212,False,,,,,False,人工智慧/機器學習的財務應用,國際經營管理碩士學位學程,碩士班,英語
+learning analytics,3,TC1001｜人工智慧導論,0.5653,0017,False,,,,,False,人工智慧導論,臺灣大專院校人工智慧學程聯盟,學士班,國語
+learning analytics,4,BA5029｜商業分析資料探勘,0.5632,4001,True,27.0,10.0,0.2703,0.0741,False,商業分析資料探勘,企業管理學系,碩博同修,國語
+learning analytics,5,IA7057｜AI商業資料分析與應用,0.5624,4206,True,29.0,2.0,0.0645,0.0345,False,AI商業資料分析與應用,工業管理研究所碩士班,碩博同修,國語
+learning analytics,6,FM5005｜AI商業資料分析與應用,0.5624,4008,True,13.0,5.0,0.2778,0.0,False,AI商業資料分析與應用,財務金融學系,碩博同修,國語
+learning analytics,7,EC5033｜AI商業資料分析與應用,0.5624,4009,True,1.0,0.0,0.0,0.0,False,AI商業資料分析與應用,經濟學系,碩博同修,國語
+learning analytics,8,IE8011｜AI商業資料分析與應用,0.5624,4204,True,12.0,0.0,0.0,0.0,False,AI商業資料分析與應用,產業經濟研究所碩士班,碩博同修,國語
+learning analytics,9,BA7126｜AI商業資料分析與應用,0.5624,4001,True,85.0,26.0,0.2342,0.3882,False,AI商業資料分析與應用,企業管理學系,碩博同修,國語
+learning analytics,10,TC5001｜機器學習,0.5623,0017,True,13.0,2.0,0.1333,1.0,False,機器學習,臺灣大專院校人工智慧學程聯盟,碩士班,英語
+learning analytics,11,CE6121｜進階資料採礦,0.5608,5002,True,,,,,True,進階資料採礦,資訊工程學系,博士班,國語
+learning analytics,12,MT2002｜網路使用者行為分析,0.5549,4000,True,21.0,0.0,0.0,1.0,False,網路使用者行為分析,管理學院,學士班,英語
+learning analytics,13,CH8134｜機器學習與數位決策於化工過程,0.5502,3004,False,,,,,False,機器學習與數位決策於化工過程,化學工程與材料工程學系,碩博同修,國語
+learning analytics,14,CE5053｜統計學習理論,0.5491,5002,True,44.0,51.0,0.5368,0.0227,True,統計學習理論,資訊工程學系,碩博同修,國語
+learning analytics,15,IA7054｜AI深度學習理論與實務,0.5474,4206,True,13.0,9.0,0.4091,0.0,False,AI深度學習理論與實務,工業管理研究所碩士班,碩博同修,國語
+learning analytics,16,FM5006｜AI深度學習理論與實務,0.5474,4008,True,2.0,0.0,0.0,0.5,False,AI深度學習理論與實務,財務金融學系,碩博同修,國語
+learning analytics,17,BA7127｜AI深度學習理論與實務,0.5474,4001,False,,,,,False,AI深度學習理論與實務,企業管理學系,博士班,國語
+learning analytics,18,NLA013｜學習分析工具實務應用,0.5453,5204,False,,,,,False,學習分析工具實務應用,網路學習科技研究所碩士班,碩士在職專班,國語
+learning analytics,19,CE6146｜深度學習介紹,0.5451,5002,True,59.0,67.0,0.5317,0.2203,False,深度學習介紹,資訊工程學系,碩博同修,英語
+learning analytics,20,MB5061｜會計資訊系統,0.5446,4212,True,5.0,0.0,0.0,0.0,False,會計資訊系統,國際經營管理碩士學位學程,碩士班,英語

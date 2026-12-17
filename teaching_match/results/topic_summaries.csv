@@ -1,0 +1,11 @@
+query,n_courses_total,n_courses_ay113,n_departments,total_enrolled,pooled_rejection_rate,pooled_rejection_rate_excl_ge
+Generative AI in education,20,10,7,315,0.3545,0.1702
+sustainable energy,20,15,12,379,0.2525,0.0455
+digital health,20,15,9,854,0.6551,0.1759
+learning analytics,20,14,9,324,0.3468,0.3468
+climate change,20,14,9,1023,0.3093,0.0036
+semiconductors,20,16,6,632,0.1271,0.1271
+space science,20,14,6,471,0.0504,0.0504
+quantum computing,20,16,7,617,0.2249,0.2269
+medieval European history,20,17,8,728,0.4659,0.1341
+competitive swimming,20,20,3,252,0.3115,0.3403

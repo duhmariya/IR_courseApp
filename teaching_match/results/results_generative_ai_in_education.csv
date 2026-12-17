@@ -1,0 +1,21 @@
+query,rank,課程鍵,similarity,開課系所代碼,offered_ay113,enrolled,rejected,rejection_rate,other_dept_share,thin_syllabus,課程名稱,開課系所,學制,授課語言
+Generative AI in education,1,NL7074｜生成式人工智慧與可擴展與可延續的創意學習,0.6938,5204,True,21.0,0.0,0.0,0.8095,False,生成式人工智慧與可擴展與可延續的創意學習,網路學習科技研究所碩士班,碩博同修,英語
+Generative AI in education,2,NL7068｜人工智慧與學習科技,0.6679,5204,True,11.0,0.0,0.0,0.0,False,人工智慧與學習科技,網路學習科技研究所碩士班,碩博同修,國語、英語
+Generative AI in education,3,SB7089｜生成式人工智慧於生醫領域的應用,0.6369,8210,True,11.0,0.0,0.0,0.5455,False,生成式人工智慧於生醫領域的應用,生醫科學與工程學系系統生物與生物資訊碩士班,碩博同修,英語
+Generative AI in education,4,LI8003｜高等學習深論,0.6114,1207,False,,,,,False,高等學習深論,學習與教學研究所碩士班,博士班,國語
+Generative AI in education,5,NLA038｜生成式AI與程式設計應用於教育資料探勘,0.6113,5204,True,,,,,False,生成式AI與程式設計應用於教育資料探勘,網路學習科技研究所碩士班,碩士在職專班,國語
+Generative AI in education,6,GS4458｜生成式人工智慧導論,0.6043,0009,False,,,,,False,生成式人工智慧導論,通識教育中心,學士班,國語
+Generative AI in education,7,IE8014｜生成式A I& 元宇宙智財權專題與案例研究,0.6032,4204,False,,,,,False,生成式A I& 元宇宙智財權專題與案例研究,產業經濟研究所碩士班,碩博同修,國語
+Generative AI in education,8,TC5006｜生成式AI：文字與圖像生成的原理與實務,0.6027,0017,True,63.0,9.0,0.125,1.0,False,生成式AI：文字與圖像生成的原理與實務,臺灣大專院校人工智慧學程聯盟,碩士班,國語
+Generative AI in education,9,TC5005｜生成式AI的人文導論,0.6012,0017,True,5.0,0.0,0.0,1.0,False,生成式AI的人文導論,臺灣大專院校人工智慧學程聯盟,碩士班,國語
+Generative AI in education,10,LA4008｜生成式人工智慧導論,0.6001,1000,True,30.0,0.0,0.0,1.0,False,生成式人工智慧導論,文學院,學士班,國語
+Generative AI in education,11,TC1006｜生成式人工智慧與機器學習導論,0.5973,0017,False,,,,,False,生成式人工智慧與機器學習導論,臺灣大專院校人工智慧學程聯盟,學士班,國語
+Generative AI in education,12,TC5013｜生成式AI應用系統與工程,0.5971,0017,False,,,,,False,生成式AI應用系統與工程,臺灣大專院校人工智慧學程聯盟,碩士班,國語
+Generative AI in education,13,IM3079｜生成式人工智慧應用,0.582,4003,False,,,,,False,生成式人工智慧應用,資訊管理學系,學士班,英語
+Generative AI in education,14,GS3709｜性別科技與社會,0.5737,0009,True,120.0,133.0,0.5257,1.0,False,性別科技與社會,通識教育中心,學士班,國語
+Generative AI in education,15,GS3708｜人工智慧與文化內容產業,0.5695,0009,False,,,,,False,人工智慧與文化內容產業,通識教育中心,學士班,國語
+Generative AI in education,16,ME5302｜人工智慧,0.564,3003,True,46.0,29.0,0.3867,0.0217,False,人工智慧,機械工程學系,碩博同修,國語
+Generative AI in education,17,SD5012｜人工智慧,0.564,9201,True,8.0,2.0,0.2,0.875,False,人工智慧,永續去碳科技碩士學位學程,碩博同修,國語
+Generative AI in education,18,CE7076｜生成式人工智慧與基礎模型於生物資訊之理論與應用,0.5606,5002,False,,,,,False,生成式人工智慧與基礎模型於生物資訊之理論與應用,資訊工程學系,學士班,國語
+Generative AI in education,19,BA7138｜多模態 AI、LLM 與生成式模型應用實務,0.5589,4001,False,,,,,False,多模態 AI、LLM 與生成式模型應用實務,企業管理學系,博士班,國語
+Generative AI in education,20,ME5210｜生成式AI與視覺於機器人應用,0.5552,3003,False,,,,,False,生成式AI與視覺於機器人應用,機械工程學系,碩博同修,國語

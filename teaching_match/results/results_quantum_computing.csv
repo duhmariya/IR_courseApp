@@ -1,0 +1,21 @@
+query,rank,課程鍵,similarity,開課系所代碼,offered_ay113,enrolled,rejected,rejection_rate,other_dept_share,thin_syllabus,課程名稱,開課系所,學制,授課語言
+quantum computing,1,PH3010｜量子與統計物理,0.5911,2002,True,30.0,0.0,0.0,0.1333,False,量子與統計物理,物理學系,學士班,國語
+quantum computing,2,EE6013｜超大型積體電路設計,0.5731,5001,True,11.0,23.0,0.6765,0.0,False,超大型積體電路設計,電機工程學系,碩博同修,國語
+quantum computing,3,PH6029｜量子場論Ⅰ,0.5629,2002,True,5.0,0.0,0.0,0.6,True,量子場論Ⅰ,物理學系,碩博同修,英語
+quantum computing,4,CE6121｜進階資料採礦,0.5504,5002,True,,,,,True,進階資料採礦,資訊工程學系,博士班,國語
+quantum computing,5,CE7024｜自然語言處理,0.5415,5002,True,63.0,19.0,0.2317,0.3016,False,自然語言處理,資訊工程學系,博士班,英語
+quantum computing,6,PH6004｜量子力學 Ⅱ,0.5377,2002,True,14.0,0.0,0.0,0.0,False,量子力學 Ⅱ,物理學系,碩博同修,英語
+quantum computing,7,CE6092｜電腦網路效能分析:排隊理論,0.5337,5002,False,,,,,False,電腦網路效能分析:排隊理論,資訊工程學系,博士班,國語
+quantum computing,8,EE4028｜量子力學導論,0.533,5001,True,104.0,6.0,0.0545,0.3654,False,量子力學導論,電機工程學系,學士班,部份英語
+quantum computing,9,CE4001｜專題實驗II,0.5234,5002,True,109.0,0.0,0.0,0.0275,True,專題實驗II,資訊工程學系,學士班,國語
+quantum computing,10,NI5014｜實驗室輪習,0.5215,8412,True,2.0,0.0,0.0,0.0,True,實驗室輪習,跨領域神經科學國際研究生博士學位學程,博士班,英語
+quantum computing,11,CE4002｜專題實驗Ⅲ,0.5201,5002,True,112.0,0.0,0.0,0.0531,True,專題實驗Ⅲ,資訊工程學系,學士班,國語
+quantum computing,12,CC0325｜人工智慧與Python,0.519,0099,True,99.0,27.0,0.2143,1.0,True,人工智慧與Python,核心通識課程,學士班,國語
+quantum computing,13,EE8031｜半導體雷射,0.5179,5001,True,15.0,0.0,0.0,0.5333,False,半導體雷射,電機工程學系,博士班,英語、部份英語
+quantum computing,14,PH7068｜光學量子資訊處理簡介,0.5171,2002,False,,,,,False,光學量子資訊處理簡介,物理學系,碩博同修,國語
+quantum computing,15,CE7074｜影音處理技術與商務,0.5142,5002,True,,,,,False,影音處理技術與商務,資訊工程學系,博士班,國語
+quantum computing,16,CE6132｜高等分散式計算模型,0.5138,5002,False,,,,,True,高等分散式計算模型,資訊工程學系,碩博同修,國語
+quantum computing,17,FM5006｜AI深度學習理論與實務,0.5132,4008,True,2.0,0.0,0.0,0.5,False,AI深度學習理論與實務,財務金融學系,碩博同修,國語
+quantum computing,18,BA7127｜AI深度學習理論與實務,0.5132,4001,False,,,,,False,AI深度學習理論與實務,企業管理學系,博士班,國語
+quantum computing,19,IA7054｜AI深度學習理論與實務,0.5132,4206,True,13.0,9.0,0.4091,0.0,False,AI深度學習理論與實務,工業管理研究所碩士班,碩博同修,國語
+quantum computing,20,CE6126｜計算型智慧,0.5123,5002,True,38.0,95.0,0.7143,0.1842,False,計算型智慧,資訊工程學系,碩博同修,國語

@@ -1,0 +1,21 @@
+query,rank,課程鍵,similarity,開課系所代碼,offered_ay113,enrolled,rejected,rejection_rate,other_dept_share,thin_syllabus,課程名稱,開課系所,學制,授課語言
+medieval European history,1,HI5015｜歐洲社會史研究,0.5253,1205,True,6.0,4.0,0.4,0.0,False,歐洲社會史研究,歷史研究所碩士班,碩士班,國語
+medieval European history,2,EL3105｜亞瑟王文學,0.4595,1002,True,70.0,6.0,0.0789,0.0571,False,亞瑟王文學,英美語文學系,學士班,英語
+medieval European history,3,AR6061｜近代西方藝術史專題研究,0.454,1206,True,8.0,0.0,0.0,0.0,False,近代西方藝術史專題研究,藝術學研究所碩士班,碩士班,英語
+medieval European history,4,FR3069｜法語史,0.4484,1003,True,24.0,0.0,0.0,0.0417,False,法語史,法國語文學系,學士班,國語
+medieval European history,5,GS3225｜戰爭與和平：近代世界外交史概論,0.4454,0009,True,179.0,550.0,0.7545,1.0,False,戰爭與和平：近代世界外交史概論,通識教育中心,學士班,國語
+medieval European history,6,FR3095｜希臘羅馬神話,0.436,1003,True,27.0,0.0,0.0,0.0,False,希臘羅馬神話,法國語文學系,學士班,法語
+medieval European history,7,FR4073｜法國文學史（19世紀）,0.4095,1003,True,61.0,0.0,0.0,0.0,False,法國文學史（19世紀）,法國語文學系,學士班,國語
+medieval European history,8,AR6044｜歐洲藝術收藏與展示文化,0.4075,1206,False,,,,,False,歐洲藝術收藏與展示文化,藝術學研究所碩士班,碩士班,英語
+medieval European history,9,FR3015｜法國文化史,0.4019,1003,False,,,,,False,法國文化史,法國語文學系,學士班,國語
+medieval European history,10,FR3103｜法國文學史（17-18世紀）,0.3994,1003,True,42.0,0.0,0.0,0.0,False,法國文學史（17-18世紀）,法國語文學系,學士班,國語
+medieval European history,11,EL3202｜英語系研究,0.3994,1002,True,59.0,10.0,0.1449,0.0169,False,英語系研究,英美語文學系,學士班,英語
+medieval European history,12,CL8229｜文化哲學,0.399,1001,False,,,,,False,文化哲學,中國文學系,碩博同修,國語
+medieval European history,13,FR4088｜法國小說I,0.3973,1003,True,12.0,0.0,0.0,0.0,False,法國小說I,法國語文學系,學士班,國語
+medieval European history,14,EC2061｜歐洲聯盟經濟議題,0.3972,4009,True,78.0,37.0,0.3217,0.1282,False,歐洲聯盟經濟議題,經濟學系,學士班,部份英語
+medieval European history,15,CL4065｜甲骨文,0.3962,1001,True,78.0,28.0,0.2642,0.0385,False,甲骨文,中國文學系,學士班,國語
+medieval European history,16,CL8266｜古文字專題,0.3939,1001,True,,,,,False,古文字專題,中國文學系,碩博同修,國語
+medieval European history,17,CL8131｜飲食文學專題,0.3932,1001,True,,,,,False,飲食文學專題,中國文學系,碩博同修,國語
+medieval European history,18,LGA005｜公共管理專題,0.3931,7004,True,,,,,True,公共管理專題,法律與政府學系,碩士在職專班,國語
+medieval European history,19,FR4067｜法國電影：歷史與經典,0.3857,1003,True,50.0,0.0,0.0,0.08,False,法國電影：歷史與經典,法國語文學系,學士班,國語
+medieval European history,20,FR3051｜法國詩歌,0.3852,1003,True,34.0,0.0,0.0,0.0,False,法國詩歌,法國語文學系,學士班,國語

@@ -1,0 +1,21 @@
+query,rank,課程鍵,similarity,開課系所代碼,offered_ay113,enrolled,rejected,rejection_rate,other_dept_share,thin_syllabus,課程名稱,開課系所,學制,授課語言
+sustainable energy,1,SL5001｜永續發展專題探討,0.5996,9203,True,27.0,0.0,0.0,0.4074,False,永續發展專題探討,永續領導力碩士學位學程,碩博同修,英語
+sustainable energy,2,MB5013｜再生能源與永續發展,0.5989,4212,True,20.0,0.0,0.0,0.0,False,再生能源與永續發展,國際經營管理碩士學位學程,碩士班,英語
+sustainable energy,3,IA7044｜再生能源與永續發展,0.5989,4206,True,13.0,0.0,0.0,0.3077,False,再生能源與永續發展,工業管理研究所碩士班,碩博同修,英語
+sustainable energy,4,SL5006｜再生能源與永續發展,0.5812,9203,True,13.0,0.0,0.0,0.0,False,再生能源與永續發展,永續領導力碩士學位學程,碩博同修,英語
+sustainable energy,5,MEA026｜能源與環境,0.566,3003,False,,,,,False,能源與環境,機械工程學系,碩士在職專班,國語
+sustainable energy,6,CC0327｜能源概論,0.5584,0099,True,148.0,117.0,0.4415,1.0,False,能源概論,核心通識課程,學士班,國語
+sustainable energy,7,ENA061｜永續環境管理,0.5518,3206,True,,,,,False,永續環境管理,環境工程研究所碩士班,碩士在職專班,國語
+sustainable energy,8,AG7117｜地質能源,0.5458,6204,True,10.0,0.0,0.0,0.4,False,地質能源,應用地質研究所碩士班,碩博同修,部份英語
+sustainable energy,9,MS5049｜儲能原理與技術,0.5452,3209,True,60.0,0.0,0.0,0.6333,False,儲能原理與技術,材料科學與工程研究所碩士班,碩博同修,英語
+sustainable energy,10,IAA024｜永續發展與企業社會責任,0.5388,4206,True,,,,,False,永續發展與企業社會責任,工業管理研究所碩士班,碩士在職專班,國語
+sustainable energy,11,EC7057｜能源經濟與政策,0.5374,4009,False,,,,,False,能源經濟與政策,經濟學系,碩博同修,英語
+sustainable energy,12,SL5018｜能源經濟與政策,0.5374,9203,False,,,,,False,能源經濟與政策,永續領導力碩士學位學程,碩博同修,英語
+sustainable energy,13,AG7123｜地熱資源調查與實作,0.528,6204,True,8.0,0.0,0.0,0.625,False,地熱資源調查與實作,應用地質研究所碩士班,碩博同修,英語
+sustainable energy,14,SD5011｜地熱資源調查與實作,0.528,9201,True,4.0,0.0,0.0,1.0,False,地熱資源調查與實作,永續去碳科技碩士學位學程,碩博同修,英語
+sustainable energy,15,SA5039｜驅動能源轉型：關鍵產業中的氫能與碳管理技術,0.5267,9000,False,,,,,False,驅動能源轉型：關鍵產業中的氫能與碳管理技術,永續與綠能科技研究學院,碩博同修,英語
+sustainable energy,16,EC3120｜能源政策導論,0.5203,4009,True,42.0,0.0,0.0,0.1905,False,能源政策導論,經濟學系,學士班,英語
+sustainable energy,17,BA7072｜企業永續管理專題I,0.5192,4001,True,,,,,False,企業永續管理專題I,企業管理學系,碩博同修,國語
+sustainable energy,18,SA5016｜能源工程,0.5171,9000,False,,,,,False,能源工程,永續與綠能科技研究學院,碩博同修,國語
+sustainable energy,19,ER6011｜能源工程,0.5171,3208,True,31.0,11.0,0.2619,0.5806,False,能源工程,能源工程研究所碩士班,碩博同修,國語
+sustainable energy,20,ES7084｜人類圈與永續性,0.5145,6410,True,3.0,0.0,0.0,0.0,False,人類圈與永續性,地球系統科學國際研究生博士學位學程,碩博同修,英語

@@ -1,0 +1,21 @@
+query,rank,課程鍵,similarity,開課系所代碼,offered_ay113,enrolled,rejected,rejection_rate,other_dept_share,thin_syllabus,課程名稱,開課系所,學制,授課語言
+competitive swimming,1,PE3791｜女子游泳隊,0.639,0001,True,,,,,True,女子游泳隊,體育室,學士班,國語
+competitive swimming,2,PE4791｜女子游泳隊,0.639,0001,True,2.0,0.0,0.0,1.0,True,女子游泳隊,體育室,學士班,國語
+competitive swimming,3,PE2791｜女子游泳隊,0.639,0001,True,5.0,0.0,0.0,1.0,True,女子游泳隊,體育室,學士班,國語
+competitive swimming,4,PE4681｜男子游泳隊,0.6243,0001,True,2.0,0.0,0.0,1.0,True,男子游泳隊,體育室,學士班,國語
+competitive swimming,5,PE2681｜男子游泳隊,0.6243,0001,True,2.0,0.0,0.0,1.0,True,男子游泳隊,體育室,學士班,國語
+competitive swimming,6,PE3681｜男子游泳隊,0.6243,0001,True,2.0,0.0,0.0,1.0,True,男子游泳隊,體育室,學士班,國語
+competitive swimming,7,PE4311｜適應體育,0.5347,0001,True,,,,,True,適應體育,體育室,學士班,國語
+competitive swimming,8,PE2311｜適應體育,0.5347,0001,True,20.0,0.0,0.0,1.0,True,適應體育,體育室,學士班,國語
+competitive swimming,9,PE2792｜女子游泳隊,0.4867,0001,True,3.0,0.0,0.0,1.0,False,女子游泳隊,體育室,學士班,國語
+competitive swimming,10,PE4792｜女子游泳隊,0.4867,0001,True,1.0,0.0,0.0,1.0,False,女子游泳隊,體育室,學士班,國語
+competitive swimming,11,PE3792｜女子游泳隊,0.4867,0001,True,,,,,False,女子游泳隊,體育室,學士班,國語
+competitive swimming,12,PE2171｜游泳概論,0.4772,0001,True,110.0,72.0,0.3956,1.0,False,游泳概論,體育室,學士班,國語
+competitive swimming,13,PE4171｜游泳概論,0.4772,0001,True,14.0,15.0,0.5172,1.0,False,游泳概論,體育室,學士班,國語
+competitive swimming,14,PE4682｜男子游泳隊,0.4758,0001,True,3.0,0.0,0.0,1.0,False,男子游泳隊,體育室,學士班,國語
+competitive swimming,15,PE2682｜男子游泳隊,0.4758,0001,True,2.0,0.0,0.0,1.0,False,男子游泳隊,體育室,學士班,國語
+competitive swimming,16,PE3682｜男子游泳隊,0.4758,0001,True,2.0,0.0,0.0,1.0,False,男子游泳隊,體育室,學士班,國語
+competitive swimming,17,ER6010｜計算流體力學,0.4694,3208,True,3.0,0.0,0.0,1.0,False,計算流體力學,能源工程研究所碩士班,碩博同修,國語
+competitive swimming,18,GS3066｜社會參與實作,0.452,0009,True,31.0,0.0,0.0,1.0,True,社會參與實作,通識教育中心,學士班,國語
+competitive swimming,19,PE4081｜排球競技,0.449,0001,True,,,,,False,排球競技,體育室,學士班,國語
+competitive swimming,20,PE2081｜排球競技,0.449,0001,True,50.0,27.0,0.3506,1.0,False,排球競技,體育室,學士班,國語
